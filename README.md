@@ -34,6 +34,11 @@ PAYOS_API_KEY=
 PAYOS_CHECKSUM_KEY=
 ```
 
+## How to run
+- Requirement: install docker desktop
+- Command: docker compose up
+- Stop: docker compose down
+
 ### And then you're done, happy doing things
 
 Credit:
